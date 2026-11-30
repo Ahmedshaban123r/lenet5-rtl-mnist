@@ -1,0 +1,24 @@
+# vsim -c -do "run -all; quit" work.tb_lenet5_top_v2 
+# Start time: 15:10:51 on Sep 05,2026
+# Loading work.tb_lenet5_top_v2
+# Loading work.lenet5_top_v2
+# Loading work.conv1_par
+# Loading work.avgpool
+# Loading work.conv2_par
+# Loading work.fc_par
+# Loading work.argmax_par
+# run -all
+# ================================================
+#   LeNet-5 v2 (Parallel) — Inference Complete
+# ================================================
+#   PREDICTED DIGIT: 7
+#   TOTAL CYCLES:    26380
+#   v1 BASELINE:     430963 cycles
+#   SPEEDUP:         16.3x
+# ================================================
+#   PASS — correct classification!
+# ================================================
+# ** Note: $finish    : ../tb/tb_lenet5_top_v2.v(75)
+#    Time: 263935 ns  Iteration: 1  Instance: /tb_lenet5_top_v2
+# End time: 15:10:53 on Sep 05,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

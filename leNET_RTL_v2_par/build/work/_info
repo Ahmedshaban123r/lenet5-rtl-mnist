@@ -1,0 +1,165 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/courses/Dr.Rania_internship/leNET_RTL_v2_par/build
+vargmax_par
+Z1 !s110 1788610227
+!i10b 1
+!s100 5Kbi9>5MPb_NaC::P]cA`2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IC7;lB94mj6[h[Ad?V2ZT=3
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z4 w1788609913
+8../rtl/argmax_par.v
+F../rtl/argmax_par.v
+!i122 1
+L0 10 119
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1788610227.000000
+!s107 ../tb/tb_lenet5_top_v2.v|../rtl/lenet5_top_v2.v|../rtl/argmax_par.v|../rtl/fc_par.v|../rtl/conv2_par.v|../rtl/avgpool.v|../rtl/conv1_par.v|
+Z7 !s90 ../rtl/conv1_par.v|../rtl/avgpool.v|../rtl/conv2_par.v|../rtl/fc_par.v|../rtl/argmax_par.v|../rtl/lenet5_top_v2.v|../tb/tb_lenet5_top_v2.v|
+!i113 1
+Z8 tCvgOpt 0
+vavgpool
+R1
+!i10b 1
+!s100 [TDnHmi5Jj9hA4N=;ciRJ2
+R2
+IQcW5Oe6Z>[l1i@]]E9Fmb3
+R3
+R0
+w1788001001
+8../rtl/avgpool.v
+F../rtl/avgpool.v
+!i122 1
+L0 17 176
+R5
+r1
+!s85 0
+31
+R6
+Z9 !s107 ../tb/tb_lenet5_top_v2.v|../rtl/lenet5_top_v2.v|../rtl/argmax_par.v|../rtl/fc_par.v|../rtl/conv2_par.v|../rtl/avgpool.v|../rtl/conv1_par.v|
+R7
+!i113 1
+R8
+vconv1_par
+R1
+!i10b 1
+!s100 _Vb=ea7KV<;>d8MgPg=In0
+R2
+I;::K@4f;Rz?b4YXZ9j0m03
+R3
+R0
+Z10 w1788609914
+8../rtl/conv1_par.v
+F../rtl/conv1_par.v
+!i122 1
+L0 18 224
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vconv2_par
+R1
+!i10b 1
+!s100 MoCEf^hR5_^^86:b=T`ZT1
+R2
+ITfeWNVjn]OcCb]cR@Dh@@1
+R3
+R0
+R10
+8../rtl/conv2_par.v
+F../rtl/conv2_par.v
+!i122 1
+L0 20 243
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vfc_par
+R1
+!i10b 1
+!s100 B:IUaRCN@UD=jzoa0Y6@H3
+R2
+IQTQaacn]VQ`U9g8BU`d<P3
+R3
+R0
+w1788609796
+8../rtl/fc_par.v
+F../rtl/fc_par.v
+!i122 1
+L0 22 206
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vlenet5_top_v2
+R1
+!i10b 1
+!s100 7QXKi:do3<4aAIHVPaEM81
+R2
+IZhIS7`hU=Hg`Pjb_i7CNZ0
+R3
+R0
+R4
+8../rtl/lenet5_top_v2.v
+F../rtl/lenet5_top_v2.v
+!i122 1
+L0 17 289
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
+vtb_lenet5_top_v2
+R1
+!i10b 1
+!s100 ;9zOe2fUoiWc0b:^XZfRO3
+R2
+I165DPHjbh>@3cb_ooY;Jm0
+R3
+R0
+w1788609937
+8../tb/tb_lenet5_top_v2.v
+F../tb/tb_lenet5_top_v2.v
+!i122 1
+L0 11 75
+R5
+r1
+!s85 0
+31
+R6
+R9
+R7
+!i113 1
+R8
